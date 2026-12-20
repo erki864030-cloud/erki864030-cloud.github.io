@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ee.flirtes.tachoroff",
+      "sha256_cert_fingerprints": [
+        "46:B1:EB:2D:F6:3C:09:C7:54:5F:76:10:61:43:22:A7:3C:DF:CF:2D:6C:99:FF:60:A0:A6:5B:A2:79:83:96:98",
+        "66:74:02:33:CB:C4:94:FC:06:1E:D3:3C:D4:90:42:65:26:BF:CA:F4:68:C0:08:45:A6:D0:BE:A9:F4:EF:A4:90",
+        "C8:68:06:86:D6:46:4C:E5:69:63:F4:E9:05:11:D6:34:58:9B:58:1B:32:85:FC:B6:EA:4E:43:66:CF:5A:A7:E8"
+      ]
+    }
+  }
+]
